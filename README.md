@@ -47,7 +47,11 @@ ollama serve
 ollama pull gemma3:270m
 ```
 
-### 2. Install backend dependencies
+### 2. Plapre prerequisites
+
+Accept Plapre model agreement, and create Hugging Face token as described in the [prerequisites](https://github.com/syv-ai/plapre?tab=readme-ov-file#prerequisites)
+
+### 3. Install backend dependencies
 
 ```bash
 cd backend
@@ -56,7 +60,7 @@ uv sync
 
 This downloads and installs PyTorch, Whisper, Silero VAD, Plapre TTS, and all other Python dependencies. First run will also download the ML model weights from HuggingFace (~1-2 GB).
 
-### 3. Install frontend dependencies
+### 4. Install frontend dependencies
 
 ```bash
 cd electron
